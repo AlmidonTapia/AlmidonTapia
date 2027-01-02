@@ -10,13 +10,13 @@
 <div align="center">
 
 ### Lenguajes de Programación
-![Lenguajes](https://skillicons.dev/icons?i=java,py,js,ts)
+![Lenguajes](https://skillicons.dev/icons?i=java,py,js,php,ts)
 
 ### Frameworks, IDEs y Librerías  
 ![Herramientas](https://skillicons.dev/icons?i=vscode,idea,androidstudio)
 
   
-![Herramientas](https://skillicons.dev/icons?i=spring,nodejs,nextjs,angular,flutter)
+![Herramientas](https://skillicons.dev/icons?i=spring,nodejs,nextjs,angular,laravel,flutter)
 
 
 ### Otras Herramientas
@@ -37,5 +37,5 @@
 <div align="center">
 
 ![Visualizaciones del Perfil](https://komarev.com/ghpvc/?username=AlmidonTapia&color=brightgreen)
-[![Seguidores en GitHub](https://img.shields.io/github/followers/AlmidonTapia?label=Seguidores&style=social)](https://github.com/AlmidonTapia)
+<!-- [![Seguidores en GitHub](https://img.shields.io/github/followers/AlmidonTapia?label=Seguidores&style=social)](https://github.com/AlmidonTapia)-->
 </div>
